@@ -1,24 +1,26 @@
 npm warn using --force Recommended protections disabled.
-npm warn audit Updating jest to 29.7.0, which is a SemVer major change.
 npm warn ERESOLVE overriding peer dependency
-npm warn While resolving: frontend@0.1.0
-npm warn Found: jest@30.5.2
+npm warn While resolving: ts-jest@25.5.1
+npm warn Found: jest@29.7.0
 npm warn node_modules/jest
-npm warn   dev jest@"29.7.0" from the root project
+npm warn   dev jest@"^29.7.0" from the root project
 npm warn
 npm warn Could not resolve dependency:
 npm warn peer jest@">=25 <26" from ts-jest@25.5.1
 npm warn node_modules/ts-jest
 npm warn   dev ts-jest@"^25.5.1" from the root project
+npm warn
+npm warn Conflicting peer dependency: jest@25.5.4
+npm warn node_modules/jest
+npm warn   peer jest@">=25 <26" from ts-jest@25.5.1
+npm warn   node_modules/ts-jest
+npm warn     dev ts-jest@"^25.5.1" from the root project
 npm warn ERESOLVE overriding peer dependency
 npm warn While resolving: ts-jest@25.5.1
 npm warn Found: typescript@5.9.3
 npm warn node_modules/typescript
-npm warn   peer typescript@">=2.7" from ts-node@10.9.2
-npm warn   node_modules/ts-node
-npm warn     dev ts-node@"^10.9.2" from the root project
-npm warn     1 more (jest-config)
-npm warn   1 more (the root project)
+npm warn   dev typescript@"^5" from the root project
+npm warn   1 more (ts-node)
 npm warn
 npm warn Could not resolve dependency:
 npm warn peer typescript@">=3.4 <4.0" from ts-jest@25.5.1
@@ -30,11 +32,11 @@ npm warn node_modules/typescript
 npm warn   peer typescript@">=3.4 <4.0" from ts-jest@25.5.1
 npm warn   node_modules/ts-jest
 npm warn     dev ts-jest@"^25.5.1" from the root project
+npm warn deprecated whatwg-encoding@3.1.1: Use @exodus/bytes instead for a more spec-conformant and faster implementation
 npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
 npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
-npm warn deprecated whatwg-encoding@3.1.1: Use @exodus/bytes instead for a more spec-conformant and faster implementation
 
-added 734 packages, and audited 735 packages in 12s
+added 735 packages, and audited 736 packages in 12s
 
 72 packages are looking for funding
   run `npm fund` for details
